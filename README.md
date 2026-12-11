@@ -11,7 +11,7 @@ I enjoy problem-solving, understanding how software works behind the scenes, and
 - Practicing problem-solving with **C++**.
 - Building my development environment and workflow on **Fedora Linux**.
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools 
 
 - **Languages:** C++, C#
 - **Backend:** ASP.NET Core (learning)
@@ -24,7 +24,7 @@ My goal is to become a strong Software Engineer by developing solid fundamentals
 
 ## 📫 Connect With Me
 
-- **GitHub:** [@Ayman-Zakaria](https://github.com/AymanZakariaSaad)
+- **LinkedIn:** [@Ayman-Zakaria](https://www.linkedin.com/in/ayman-zakaria-270737294/)
 
 ---
 
